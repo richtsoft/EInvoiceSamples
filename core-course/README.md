@@ -3,6 +3,14 @@
 Core course: modules 1–3, one new concept per lesson. Needs the .NET 10 SDK and the packages `Richtsoft.*`
 (see the README in the root folder).
 
+## Module 1 — validating master data
+
+| Lesson | Sample | New concept | Packages |
+|---|---|---|---|
+| 1 | [`01-one-field`](01-one-field/README.md) | `FieldToValidate`, the four verdicts per field, only `Passed` acquits, spaces only are an error | `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` |
+| 2 | [`02-missing-terms`](02-missing-terms/README.md) | `ExplainTerm` beforehand, read `MissingTerms` from the report and supply them | `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` |
+| 3 | [`03-groups-and-limits`](03-groups-and-limits/README.md) | Group rule BR-DE-16, declare a group empty, the limit of field validation (totals) | `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` |
+
 ## Module 2 — writing invoices
 
 | Lesson | Sample | New concept | Packages |
@@ -12,4 +20,4 @@ Core course: modules 1–3, one new concept per lesson. Needs the .NET 10 SDK an
 | 6 | [`06-hybrid-pdf`](06-hybrid-pdf/README.md) | Font, `CreatePdfAsync`, `SaveAs`/`Summary`, `Details` | `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` |
 | 7 | [`07-xrechnung`](07-xrechnung/README.md) | Profile XRechnung, Leitweg-ID (BT-10), `BR-DE-*` | `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` |
 
-Modules 1 (field validation) and 3 (receiving) follow later.
+Module 3 (receiving) follows later.

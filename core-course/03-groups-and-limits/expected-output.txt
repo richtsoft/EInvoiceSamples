@@ -1,0 +1,32 @@
+BR-DE-16, neither: violated
+BR-DE-16, VAT ID: decided, satisfied
+BR-DE-16, tax number only: decided, satisfied
+
+payment form as is: 7 rule(s) not yet decidable
+=== payment form as is
+  verdict BT-81: NotEvaluated
+  verdict BT-84: NotEvaluated
+  verdict BT-85: NotEvaluated
+  not yet decidable: BR-DE-23-b (missing BG-18, BT-89, BT-90, BT-91)
+  not yet decidable: BR-DE-24-a (missing BG-18)
+  not yet decidable: BR-DE-24-b (missing BT-89, BT-90, BT-91)
+  not yet decidable: BR-DE-20 (missing BT-91)
+  not yet decidable: BR-DE-25-a (missing BT-89, BT-90, BT-91)
+  not yet decidable: BR-DE-25-b (missing BG-18)
+  not yet decidable: PEPPOL-EN16931-R061 (missing BT-89)
+
+payment form with card and direct debit empty: 0 rule(s) not yet decidable
+=== payment form with card and direct debit empty
+  verdict BT-81: Passed
+  verdict BT-84: Passed
+  verdict BT-85: Passed
+  verdict BG-18: Passed
+  verdict BG-19: Passed
+
+=== BT-112 alone
+  verdict BT-112: NotEvaluated
+  not yet decidable: FX-EN-BR-CO-15 (missing BT-109, BT-110)
+  not yet decidable: FX-EN-BR-CO-16 (missing BT-115, BT-113, BT-114)
+  not yet decidable: FX-EN-RS-DROP-BG-DEX-09 (missing BT-109, BT-110, BT-115, BT-106, BT-107, BT-108, BT-111, BT-113, BT-114)
+
+IsValid: False
