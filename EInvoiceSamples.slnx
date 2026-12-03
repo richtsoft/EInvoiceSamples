@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/quickstart/">
+    <Project Path="quickstart/01-create-invoice/CreateInvoice.csproj" />
+    <Project Path="quickstart/02-validate-a-field/ValidateField.csproj" />
+    <Project Path="quickstart/03-import-invoice/ImportInvoice.csproj" />
+  </Folder>
+  <Folder Name="/core-course/">
+    <Project Path="core-course/04-invoice-model/CourseInvoiceModel.csproj" />
+    <Project Path="core-course/05-amounts/CourseAmounts.csproj" />
+    <Project Path="core-course/06-hybrid-pdf/CourseHybridPdf.csproj" />
+    <Project Path="core-course/07-xrechnung/CourseXRechnung.csproj" />
+  </Folder>
+  <Folder Name="/demo/">
+    <Project Path="demo/InvoiceTotals/InvoiceTotals.csproj" />
+  </Folder>
+</Solution>

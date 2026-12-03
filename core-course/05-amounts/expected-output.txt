@@ -1,0 +1,23 @@
+=== A) The suite calculates
+valid, written
+
+=== B) The customer calculates, one cent off
+not valid, nothing written
+  [Error] FX-EN-BR-CO-15
+  summary: Not written: 1 error in the validation report (BR-CO-15).
+
+=== C) The customer calculates correctly
+valid, written
+
+=== D) Nobody calculates
+not valid, nothing written
+  [Error] FX-EN-BR-13 at Invoice total amount without VAT (BT-109)
+  [Error] FX-EN-BR-14 at Invoice total amount with VAT (BT-112)
+  [Error] FX-EN-BR-15 at Amount due for payment (BT-115)
+  [Error] FX-EN-BR-12 at Sum of Invoice line net amount (BT-106)
+  [Error] FX-EN-BR-24 at Line 1 · Invoice line net amount (BT-131)
+  [Error] FX-EN-BR-S-01
+  [Error] FX-EN-BR-CO-18 at VAT breakdown (BG-23)
+  [Information] RS-CALC-01
+  summary: Not written: 7 errors in the validation report (BR-12, BR-13, BR-14, BR-15, BR-24, BR-CO-18, BR-S-01). Amounts are missing — calculate them yourself or let the suite calculate them (IInvoiceCalculator).
+

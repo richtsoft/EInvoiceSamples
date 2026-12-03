@@ -1,0 +1,21 @@
+## .NET
+bin/
+obj/
+artifacts/
+TestResults/
+*.user
+*.suo
+*.binlog
+
+## IDEs
+.vs/
+.vscode/
+.idea/
+
+## Operating system
+Thumbs.db
+.DS_Store
+
+## Output files written by the samples when they run
+quickstart/01-create-invoice/invoice.pdf
+core-course/06-hybrid-pdf/invoice-l6.pdf

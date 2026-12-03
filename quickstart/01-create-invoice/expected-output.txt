@@ -1,0 +1,2 @@
+Validation EN 16931: valid
+written: invoice.pdf (attachment factur-x.xml)

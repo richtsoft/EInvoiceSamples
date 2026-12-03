@@ -1,0 +1,18 @@
+<Project>
+
+  <PropertyGroup>
+    <!-- The suite version is pinned here and only here. Project files write Version="[$(RichtsoftSuiteVersion)]".
+         Package source: nuget.org from version 1.0.0 of the suite. -->
+    <RichtsoftSuiteVersion>1.0.0-dev.47</RichtsoftSuiteVersion>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+</Project>

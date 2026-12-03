@@ -1,0 +1,9 @@
+Invoice Mueller & Soehne
+  Consulting (hours)               12 x    95.00 =   1140.00  (19%)
+  Travel expenses (flat rate)       1 x   120.00 =    120.00  (19%)
+  Reference book                    2 x    39.90 =     79.80  (7%)
+Sum of line net amounts (BT-106):    1339.80
+VAT 19% on   1260.00 (BT-116/117):     239.40
+VAT  7% on     79.80 (BT-116/117):       5.59
+Total VAT (BT-110):                   244.99
+Amount due (BT-112):                 1584.79

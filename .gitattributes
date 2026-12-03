@@ -1,0 +1,12 @@
+* text=auto
+
+# Font and licence file byte for byte as delivered: the checksums in fonts/SOURCE.md hold for every clone.
+fonts/LiberationSans-2.1.5/** -text
+*.ttf binary
+*.pdf binary
+
+# Samples and their expected output always with LF, so the output files compare equal on every platform.
+demo/** text eol=lf
+quickstart/** text eol=lf
+core-course/** text eol=lf
+**/expected-output*.txt text eol=lf

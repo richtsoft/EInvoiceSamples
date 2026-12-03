@@ -1,0 +1,13 @@
+profile: XRechnung, BT-24 urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0
+
+=== XRechnung, as in lesson 5
+not valid, nothing written
+  [Error] BR-DE-2 at Seller contact (BG-6)
+  [Error] BR-DE-15 at Buyer reference (BT-10)
+  [Error] PEPPOL-EN16931-R010 at Buyer electronic address (BT-49)
+  [Error] PEPPOL-EN16931-R020 at Seller electronic address (BT-34)
+  summary: Not written: 4 errors in the validation report (BR-DE-15, BR-DE-2, PEPPOL-EN16931-R010, PEPPOL-EN16931-R020).
+
+=== XRechnung, completed
+valid, written
+
