@@ -1,0 +1,15 @@
+=== to BASIC
+  changed: SpecificationIdentifier (BT-24): ProfileIdentifierSet
+written, verdict valid
+  [Warning] FX-B-PEPPOL-EN16931-R008
+
+=== to XRECHNUNG
+  changed: SpecificationIdentifier (BT-24): ProfileIdentifierSet
+  changed: BusinessProcessType (BT-23): ProfileIdentifierSet
+not written: 4 error(s)
+  [Error] BR-DE-2
+  [Error] BR-DE-15
+  [Information] BR-DE-TMP-32
+  [Error] PEPPOL-EN16931-R010
+  [Error] PEPPOL-EN16931-R020
+

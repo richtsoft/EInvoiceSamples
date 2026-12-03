@@ -1,0 +1,24 @@
+=== invoice-cii.xml
+imported: RE-2026-0815 of 2026-09-22, Mueller & Soehne GmbH to Beispielkaeufer AG, 1,190.00 EUR
+validation EN 16931: valid
+  [Warning] FX-EN-PEPPOL-EN16931-R008 at Delivery information (BG-13)
+discarded: 0 field(s)
+
+=== invoice-ubl.xml
+imported: RE-2026-0815 of 2026-09-22, Mueller & Soehne GmbH to Beispielkaeufer AG, 1,190.00 EUR
+validation EN 16931: valid
+discarded: 0 field(s)
+
+=== invoice-cii.xml as XRechnung
+imported: RE-2026-0815 of 2026-09-22, Mueller & Soehne GmbH to Beispielkaeufer AG, 1,190.00 EUR
+validation XRechnung: not valid
+  [Warning] IMP-11
+  [Error] BR-DE-2 at Seller contact (BG-6)
+  [Error] BR-DE-15 at Buyer reference (BT-10)
+  [Warning] BR-DE-21 at Specification identifier (BT-24)
+  [Information] BR-DE-TMP-32
+  [Error] PEPPOL-EN16931-R001 at Business process type (BT-23)
+  [Error] PEPPOL-EN16931-R010 at Buyer electronic address (BT-49)
+  [Error] PEPPOL-EN16931-R020 at Seller electronic address (BT-34)
+discarded: 0 field(s)
+

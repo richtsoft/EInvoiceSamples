@@ -20,4 +20,10 @@ Core course: modules 1–3, one new concept per lesson. Needs the .NET 10 SDK an
 | 6 | [`06-hybrid-pdf`](06-hybrid-pdf/README.md) | Font, `CreatePdfAsync`, `SaveAs`/`Summary`, `Details` | `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` |
 | 7 | [`07-xrechnung`](07-xrechnung/README.md) | Profile XRechnung, Leitweg-ID (BT-10), `BR-DE-*` | `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` |
 
-Module 3 (receiving) follows later.
+## Module 3 — receiving invoices
+
+| Lesson | Sample | New concept | Packages |
+|---|---|---|---|
+| 8 | [`08-incoming-invoice`](08-incoming-invoice/README.md) | Import CII and UBL, profile of the document, discarded fields, importing is not validating (prescribe a profile) | `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` |
+| 9 | [`09-convert-invoice`](09-convert-invoice/README.md) | `IEInvoiceConverter`: nothing invented, nothing lost silently (`RS-CONV-01`) | `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` |
+| 10 | [`10-round-trip`](10-round-trip/README.md) | Round trip: create, import from memory, compare | `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` |

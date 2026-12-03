@@ -12,6 +12,9 @@
     <Project Path="core-course/05-amounts/CourseAmounts.csproj" />
     <Project Path="core-course/06-hybrid-pdf/CourseHybridPdf.csproj" />
     <Project Path="core-course/07-xrechnung/CourseXRechnung.csproj" />
+    <Project Path="core-course/08-incoming-invoice/CourseIncomingInvoice.csproj" />
+    <Project Path="core-course/09-convert-invoice/CourseConvertInvoice.csproj" />
+    <Project Path="core-course/10-round-trip/CourseRoundTrip.csproj" />
   </Folder>
   <Folder Name="/demo/">
     <Project Path="demo/InvoiceTotals/InvoiceTotals.csproj" />

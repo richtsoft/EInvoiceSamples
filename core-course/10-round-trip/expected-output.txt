@@ -1,0 +1,12 @@
+created: valid
+imported: valid
+  invoice number: same
+  invoice date: same
+  seller: same
+  buyer: same
+  number of lines: same
+  number of VAT breakdowns: same
+  net total (BT-109): same
+  grand total (BT-112): same
+  amount due (BT-115): same
+round trip: ok
