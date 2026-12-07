@@ -10,7 +10,7 @@
   finding [Warning] BR-DE-28
   not yet decidable: FX-EN-CII-SR-455 (missing BT-41, BT-42)
   not yet decidable: BR-DE-2 (missing BT-41, BT-42)
-  not yet decidable: FX-EN-PEPPOL-EN16931-R008 (missing )
+  not yet decidable: FX-EN-PEPPOL-EN16931-R008 (needs the whole invoice)
 
 === BT-43 well-formed
   verdict BT-43: NotEvaluated

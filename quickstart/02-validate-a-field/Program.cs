@@ -30,7 +30,7 @@ void Check(string email)
     }
     foreach (RuleDiagnostic diagnostic in report.NotEvaluated)
     {
-        Console.WriteLine($"  not yet decidable: {diagnostic.RuleId} (missing {string.Join(", ", diagnostic.MissingTerms)})");
+        Console.WriteLine($"  not yet decidable: {diagnostic.RuleId} ({(diagnostic.MissingTerms.Count == 0 ? "needs the whole invoice" : $"missing {string.Join(", ", diagnostic.MissingTerms)}")})");
     }
     // </snippet>
     Console.WriteLine();
