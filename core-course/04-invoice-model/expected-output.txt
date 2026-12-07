@@ -9,5 +9,5 @@ not valid, nothing written
   [Warning] FX-EN-PEPPOL-EN16931-R008 at Delivery information (BG-13)
   [Error] FX-EN-BR-CO-18 at VAT breakdown (BG-23)
   [Information] RS-CALC-01
-  summary: Not written: 3 errors in the validation report (BR-CO-14, BR-CO-18, BR-S-01). Amounts are missing — calculate them yourself or let the suite calculate them (IInvoiceCalculator).
+  summary: Not written: 3 errors in the validation report (BR-CO-14, BR-CO-18, BR-S-01). Amounts are missing — calculate them yourself or let IInvoiceCalculator calculate them.
 

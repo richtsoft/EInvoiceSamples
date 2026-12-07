@@ -1,7 +1,7 @@
 === Without a font
 not valid, nothing written
   [Error] RS-PRINT-03
-  summary: Not written: No font for the PDF: set CreateSettings.Font (the suite ships no font) or CreateSettings.Layout.
+  summary: Not written: No font for the PDF: set CreateSettings.Font (no font is shipped) or CreateSettings.Layout.
 
 === With a font
 valid, written

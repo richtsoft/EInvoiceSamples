@@ -3,7 +3,7 @@
   <PropertyGroup>
     <!-- The suite version is pinned here and only here. Project files write Version="[$(RichtsoftSuiteVersion)]".
          Package source: nuget.org from version 1.0.0 of the suite. -->
-    <RichtsoftSuiteVersion>1.0.0-dev.48</RichtsoftSuiteVersion>
+    <RichtsoftSuiteVersion>1.0.0-dev.49</RichtsoftSuiteVersion>
   </PropertyGroup>
 
   <PropertyGroup>
