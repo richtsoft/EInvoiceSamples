@@ -6,8 +6,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- One package: the German market shell of the line V2_5_2 (entry point EInvoiceSuite with the reader). -->
-    <PackageReference Include="Richtsoft.EInvoice.Germany.Zugferd.V2_5_2" Version="[$(RichtsoftSuiteVersion)]" />
+    <!-- One package: the German market shell; version 1.x is ZUGFeRD 2.5.2 / Factur-X 1.09.2 (entry point EInvoiceSuite with the reader). -->
+    <PackageReference Include="Richtsoft.EInvoice.Germany" Version="[$(RichtsoftSuiteVersion)]" />
   </ItemGroup>
 
   <ItemGroup>

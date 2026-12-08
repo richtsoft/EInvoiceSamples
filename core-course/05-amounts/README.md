@@ -17,6 +17,6 @@ when you compare it with the file.
 
 ## Package
 
-- `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
+- `Richtsoft.EInvoice.Germany` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
 
 All data in the sample is fictitious.

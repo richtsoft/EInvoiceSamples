@@ -14,7 +14,7 @@ against the current folder. The program exits with 1 if no invoice could be impo
 
 ## Package
 
-- `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
+- `Richtsoft.EInvoice.Germany` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
 
 ## Input file
 

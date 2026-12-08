@@ -14,6 +14,6 @@ The program exits with 1 if the created invoice is not valid, the import yields 
 
 ## Package
 
-- `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
+- `Richtsoft.EInvoice.Germany` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
 
 All data in the sample is fictitious.

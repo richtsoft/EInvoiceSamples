@@ -14,7 +14,7 @@ not valid. Expected output: see [`expected-output.txt`](expected-output.txt).
 
 ## Package
 
-- `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
+- `Richtsoft.EInvoice.Germany` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
 
 ## Font
 

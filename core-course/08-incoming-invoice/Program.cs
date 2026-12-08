@@ -2,7 +2,7 @@
 
 using System.Globalization;
 using Richtsoft.EInvoice;
-using Richtsoft.EInvoice.Germany.Zugferd;
+using Richtsoft.EInvoice.Germany;
 
 var suite = new EInvoiceSuite();
 string cii = Path.Combine(AppContext.BaseDirectory, "inbox", "invoice-cii.xml");

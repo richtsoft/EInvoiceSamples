@@ -14,6 +14,6 @@ The program exits with 1 if BASIC is not written or XRechnung is written. Expect
 
 ## Package
 
-- `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
+- `Richtsoft.EInvoice.Germany` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
 
 The file in `inbox/` is the sample invoice of the suite (written by the suite, fictitious data).

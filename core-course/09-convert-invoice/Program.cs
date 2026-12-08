@@ -2,7 +2,7 @@
 
 using Richtsoft.EInvoice;
 using Richtsoft.EInvoice.Core.Validation;
-using Richtsoft.EInvoice.Germany.Zugferd;
+using Richtsoft.EInvoice.Germany;
 using Richtsoft.EInvoice.ProfileMapping;
 using Richtsoft.EInvoice.Validation.Profiles;
 

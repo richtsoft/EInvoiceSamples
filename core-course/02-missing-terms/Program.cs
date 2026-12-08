@@ -1,7 +1,7 @@
 // Core course, lesson 2 — what is still missing: read the missing fields from the report and supply them.
 
 using Richtsoft.EInvoice.Core.Validation;
-using Richtsoft.EInvoice.Germany.Zugferd;
+using Richtsoft.EInvoice.Germany;
 using Richtsoft.EInvoice.Validation.BusinessRules;
 
 var validator = new BusinessRuleValidator(EInvoiceProfiles.XRechnung.Catalog);

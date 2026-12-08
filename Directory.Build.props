@@ -3,7 +3,7 @@
   <PropertyGroup>
     <!-- The suite version is pinned here and only here. Project files write Version="[$(RichtsoftSuiteVersion)]".
          Package source: nuget.org from version 1.0.0 of the suite. -->
-    <RichtsoftSuiteVersion>1.0.0-dev.50</RichtsoftSuiteVersion>
+    <RichtsoftSuiteVersion>1.0.0-dev.51</RichtsoftSuiteVersion>
   </PropertyGroup>
 
   <PropertyGroup>
@@ -13,6 +13,9 @@
 
   <PropertyGroup Condition="'$(Configuration)' == 'Release'">
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- Without a licence key the suite reports RSEINV0001 at build time. It stays a warning, never an error;
+         set RICHTSOFT_EINVOICE_LICENSE_TOKEN or <user profile>/.richtsoft/einvoice-license.token to remove it. -->
+    <WarningsNotAsErrors>$(WarningsNotAsErrors);RSEINV0001</WarningsNotAsErrors>
   </PropertyGroup>
 
 </Project>

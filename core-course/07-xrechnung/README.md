@@ -15,7 +15,7 @@ The program exits with 1 if the completed invoice is not valid. Expected output:
 
 ## Package
 
-- `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
+- `Richtsoft.EInvoice.Germany` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
 
 All data in the sample is fictitious: the authority, its Leitweg-ID, the `.example` addresses, and the phone number
 from the Berlin block 23125 reserved for film and television.

@@ -1,7 +1,7 @@
 // Core course, lesson 1 — one field: validate single input fields and read the four verdicts per field.
 
 using Richtsoft.EInvoice.Core.Validation;
-using Richtsoft.EInvoice.Germany.Zugferd;
+using Richtsoft.EInvoice.Germany;
 using Richtsoft.EInvoice.Validation.BusinessRules;
 
 // <snippet:l1-validator>

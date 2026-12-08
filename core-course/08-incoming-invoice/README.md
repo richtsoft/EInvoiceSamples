@@ -15,6 +15,6 @@ The program exits with 1 if a file yields no invoice model. Expected output: see
 
 ## Package
 
-- `Richtsoft.EInvoice.Germany.Zugferd.V2_5_2` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
+- `Richtsoft.EInvoice.Germany` — version pinned in [`Directory.Build.props`](../../Directory.Build.props)
 
 The files in `inbox/` are the sample invoices of the suite (written by the suite, fictitious data).

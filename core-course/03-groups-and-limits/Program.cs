@@ -1,7 +1,7 @@
 // Core course, lesson 3 — groups and limits: an "or" rule, a group declared empty, and where field validation ends.
 
 using Richtsoft.EInvoice.Core.Validation;
-using Richtsoft.EInvoice.Germany.Zugferd;
+using Richtsoft.EInvoice.Germany;
 using Richtsoft.EInvoice.Validation.BusinessRules;
 
 var validator = new BusinessRuleValidator(EInvoiceProfiles.XRechnung.Catalog);

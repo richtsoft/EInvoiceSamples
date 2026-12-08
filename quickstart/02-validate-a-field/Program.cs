@@ -1,7 +1,7 @@
 // Quickstart 2 — validate one field (BT-43, the seller's e-mail) against the XRechnung rules, without an invoice.
 
 using Richtsoft.EInvoice.Core.Validation;
-using Richtsoft.EInvoice.Germany.Zugferd;
+using Richtsoft.EInvoice.Germany;
 using Richtsoft.EInvoice.Validation.BusinessRules;
 
 // <snippet:qs-field-validator>

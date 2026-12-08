@@ -2,7 +2,7 @@
 
 using Richtsoft.EInvoice;
 using Richtsoft.EInvoice.Core.Model;
-using Richtsoft.EInvoice.Germany.Zugferd;
+using Richtsoft.EInvoice.Germany;
 
 var suite = new EInvoiceSuite();
 
