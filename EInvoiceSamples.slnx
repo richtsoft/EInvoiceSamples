@@ -16,6 +16,13 @@
     <Project Path="core-course/09-convert-invoice/CourseConvertInvoice.csproj" />
     <Project Path="core-course/10-round-trip/CourseRoundTrip.csproj" />
   </Folder>
+  <Folder Name="/cases/">
+    <Project Path="cases/credit-note/CaseCreditNote.csproj" />
+    <Project Path="cases/invoice-correction/CaseInvoiceCorrection.csproj" />
+    <Project Path="cases/partial-and-final-invoice/CasePartialAndFinalInvoice.csproj" />
+    <Project Path="cases/allowances-and-charges/CaseAllowancesAndCharges.csproj" />
+    <Project Path="cases/cash-discount/CaseCashDiscount.csproj" />
+  </Folder>
   <Folder Name="/demo/">
     <Project Path="demo/InvoiceTotals/InvoiceTotals.csproj" />
   </Folder>

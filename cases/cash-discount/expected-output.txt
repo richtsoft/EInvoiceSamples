@@ -1,0 +1,8 @@
+=== Cash discount with line break, XRechnung
+valid, written
+imported: payment terms #SKONTO#TAGE=14#PROZENT=2.00#\n
+imported: amount due 1,190.00 EUR
+
+=== Cash discount without line break, XRechnung
+not valid, nothing written
+  [Error] BR-DE-18 at Payment terms (BT-20)

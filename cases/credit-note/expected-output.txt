@@ -1,0 +1,4 @@
+=== Credit note, EN 16931
+valid, written
+imported: type 381, refers to RE-2026-0104 of 2026-09-22
+imported: amount due 238.00 EUR

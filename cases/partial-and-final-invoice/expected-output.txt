@@ -1,0 +1,12 @@
+=== Partial invoice, EN 16931
+valid, written
+imported: type 326, due 3,570.00 EUR
+
+=== Final invoice, EN 16931
+valid, written
+imported: type 380, 2 preceding invoice(s): AR-2026-0001, AR-2026-0002
+imported: gross 11,900.00, paid 7,140.00, due 4,760.00 EUR
+
+=== Final invoice, XRechnung
+not valid, nothing written
+  [Error] RS-CARD-BG-3 at Preceding invoice reference (BG-3)

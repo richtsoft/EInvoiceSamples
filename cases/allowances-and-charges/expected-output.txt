@@ -1,0 +1,5 @@
+=== Allowances and charges, EN 16931
+valid, written
+imported: line 1 net 980.00
+imported: allowances 69.00, charges 25.00
+imported: net 1,336.00, VAT 253.84, gross 1,589.84 EUR
