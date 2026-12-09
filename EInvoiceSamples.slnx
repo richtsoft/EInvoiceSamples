@@ -22,6 +22,11 @@
     <Project Path="cases/partial-and-final-invoice/CasePartialAndFinalInvoice.csproj" />
     <Project Path="cases/allowances-and-charges/CaseAllowancesAndCharges.csproj" />
     <Project Path="cases/cash-discount/CaseCashDiscount.csproj" />
+    <Project Path="cases/service-period/CaseServicePeriod.csproj" />
+    <Project Path="cases/attachment/CaseAttachment.csproj" />
+    <Project Path="cases/small-business/CaseSmallBusiness.csproj" />
+    <Project Path="cases/intra-community-supply/CaseIntraCommunitySupply.csproj" />
+    <Project Path="cases/all-profiles/CaseAllProfiles.csproj" />
   </Folder>
   <Folder Name="/demo/">
     <Project Path="demo/InvoiceTotals/InvoiceTotals.csproj" />

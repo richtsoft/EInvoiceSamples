@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- One package: the German market shell; version 1.x is ZUGFeRD 2.5.2 / Factur-X 1.09.2 (entry point EInvoiceSuite, profiles, rules). -->
+    <PackageReference Include="Richtsoft.EInvoice.Germany" Version="[$(RichtsoftSuiteVersion)]" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- PDF/A embeds every font; the suite ships none. Liberation Sans is copied next to the program. -->
+    <None Include="../../fonts/LiberationSans-2.1.5/LiberationSans-Regular.ttf" Link="LiberationSans-Regular.ttf" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../fonts/LiberationSans-2.1.5/LiberationSans-Bold.ttf" Link="LiberationSans-Bold.ttf" CopyToOutputDirectory="PreserveNewest" />
+    <!-- SIL OFL 1.1: the licence travels with every copy of the font. -->
+    <None Include="../../fonts/LiberationSans-2.1.5/LICENSE" Link="LiberationSans-LICENSE" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

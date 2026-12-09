@@ -1,0 +1,8 @@
+=== Small business, EN 16931
+valid, written
+imported: VAT 0.00, gross 1,000.00 EUR
+imported: exemption reason present: yes
+
+=== Small business without seller identifier, EN 16931
+not valid, nothing written
+  [Error] FX-EN-BR-CO-26 at Seller (BG-4)

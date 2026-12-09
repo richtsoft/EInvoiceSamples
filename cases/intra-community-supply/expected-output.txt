@@ -1,0 +1,9 @@
+=== Intra-community supply, EN 16931
+valid, written
+imported: seller VAT ID DE123456789, buyer VAT ID ATU12345678
+imported: delivered 2026-09-20 to AT
+imported: VAT 0.00, gross 1,000.00 EUR
+
+=== Intra-community supply without deliver-to address, EN 16931
+not valid, nothing written
+  [Error] FX-EN-BR-IC-12

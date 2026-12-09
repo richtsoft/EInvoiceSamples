@@ -1,0 +1,6 @@
+MINIMUM    XML valid, PDF valid, imported as MINIMUM, lines 0 of 1, e-invoice in Germany: no
+BASIC WL   XML valid, PDF valid, imported as BASIC WL, lines 0 of 1, e-invoice in Germany: no
+BASIC      XML valid, PDF valid, imported as BASIC, lines 1 of 1, e-invoice in Germany: yes
+EN 16931   XML valid, PDF valid, imported as EN 16931, lines 1 of 1, e-invoice in Germany: yes
+EXTENDED   XML valid, PDF valid, imported as EXTENDED, lines 1 of 1, e-invoice in Germany: yes
+XRechnung  XML valid, PDF valid, imported as XRechnung, lines 1 of 1, e-invoice in Germany: yes

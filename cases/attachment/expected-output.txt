@@ -1,0 +1,4 @@
+=== Invoice with attachment, EN 16931, hybrid PDF
+valid, written
+imported: 1 attachment(s)
+imported: TS-2026-09 timesheet-2026-09.csv (text/csv), content same: yes
