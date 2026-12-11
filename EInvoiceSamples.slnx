@@ -3,6 +3,7 @@
     <Project Path="quickstart/01-create-invoice/CreateInvoice.csproj" />
     <Project Path="quickstart/02-validate-a-field/ValidateField.csproj" />
     <Project Path="quickstart/03-import-invoice/ImportInvoice.csproj" />
+    <Project Path="quickstart/04-at-a-glance/AtAGlance.csproj" />
   </Folder>
   <Folder Name="/core-course/">
     <Project Path="core-course/01-one-field/CourseOneField.csproj" />

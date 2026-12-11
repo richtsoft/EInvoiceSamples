@@ -1,0 +1,15 @@
+=== validate a received invoice
+valid
+[Warning] FX-EN-PEPPOL-EN16931-R008
+
+=== create an XRechnung
+valid
+
+=== validate one field
+[Warning] BR-DE-28
+
+=== step: create
+written
+
+=== step: validate
+valid

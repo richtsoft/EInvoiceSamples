@@ -1,6 +1,6 @@
 # Quickstart
 
-Quickstart course: three recipes, first success in ten minutes. Needs the .NET 10 SDK and the packages
+Quickstart course: three recipes, first success in ten minutes; sample 04 shows the three tasks at a glance. Needs the .NET 10 SDK and the packages
 `Richtsoft.*` (see the README in the root folder).
 
 | Sample | What it shows | Packages |
@@ -8,6 +8,7 @@ Quickstart course: three recipes, first success in ten minutes. Needs the .NET 1
 | [`01-create-invoice`](01-create-invoice/README.md) | Invoice model → hybrid PDF (EN 16931); the suite calculates the amounts | `Richtsoft.EInvoice.Germany` |
 | [`02-validate-a-field`](02-validate-a-field/README.md) | Validate one field (BT-43) against the rules, without an invoice | `Richtsoft.EInvoice.Germany` |
 | [`03-import-invoice`](03-import-invoice/README.md) | Import a received invoice and validate it: one call, one verdict | `Richtsoft.EInvoice.Germany` |
+| [`04-at-a-glance`](04-at-a-glance/README.md) | The three tasks at a glance: validate a received invoice, create an XRechnung, validate one field | `Richtsoft.EInvoice.Germany` |
 
 ## Building without a licence key
 

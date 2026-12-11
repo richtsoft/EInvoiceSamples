@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- One package: the German market shell; version 1.x is ZUGFeRD 2.5.2 / Factur-X 1.09.2 (entry point EInvoiceSuite, profiles, rules). -->
+    <PackageReference Include="Richtsoft.EInvoice.Germany" Version="[$(RichtsoftSuiteVersion)]" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The received invoice, copied next to the program as received.xml (the short name the code uses). -->
+    <None Include="inbox/invoice-cii.xml" Link="received.xml" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
