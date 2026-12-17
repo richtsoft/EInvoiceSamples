@@ -3,13 +3,14 @@
 Runnable samples that show how to build the e-invoicing suite **Richtsoft.EInvoice** into your own .NET applications.
 Every sample is a project of its own with one `Program.cs`; all of them are in the solution `EInvoiceSamples.slnx`.
 
-> **Status: release candidate.** The samples restore the packages `Richtsoft.*` from nuget.org, starting with the first
-> release 1.0.0 of the suite. Until then this repository is reference code and does not build.
+> The samples use version 1.0.0 of the suite from nuget.org. They grow course by course.
 
 ## Prerequisites
 
 - **.NET 10 SDK** (the version is fixed in [`global.json`](global.json))
-- The packages `Richtsoft.*` from nuget.org (from version 1.0.0)
+- The packages `Richtsoft.*` from nuget.org. `dotnet restore` fetches them; no other package source is needed.
+- No licence key is needed to build and run the samples. Without a key the build reports the warning `RSEINV0001`,
+  a notice and not an error; see [Building without a licence key](quickstart/README.md#building-without-a-licence-key).
 
 ## Folders
 
